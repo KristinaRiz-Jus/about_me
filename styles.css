@@ -1,0 +1,172 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+
+}
+
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 2.5rem;
+  background-color: hsl(0, 0%, 97%);
+  height: 8rem;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between; 
+align-items: center;
+  width: 60vw;                
+  max-width: 75rem;      
+  margin: 0 auto;        
+  box-sizing: border-box;
+  flex-wrap: wrap;
+padding: 0 1rem;
+}
+
+
+
+nav {
+  display: flex;
+  justify-content: flex-end;
+    flex: 1;             
+  min-width: 220px;
+}
+
+.title {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-width: 13rem;
+    word-break: break-word;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.title h2 {
+  margin: 0;
+  font-size: 1.2rem;
+  color: hsla(216, 92%, 45%);
+}
+
+.title h3 {
+  margin: 5px 0 0;
+  font-size: 0.5rem;
+  color: hsl(216, 92%, 80%);
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 20px;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+nav a {
+  text-decoration: none;
+  color: hsl(0, 2%, 43%);
+  font-weight: bold;
+  font-size: 0.75rem;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.blog-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 2.5rem;
+  width: 60vw;
+   margin: 1rem auto;
+  max-width: 75rem;
+}
+.bold-sentence {
+  font-weight: bold;
+}
+
+
+.about-me-post {
+  flex: 1;
+  padding: 20px;
+  box-sizing: border-box;
+  overflow-y: auto;
+}
+
+.about-me-photo {
+    width: 100%;
+object-fit: cover;
+object-position: center;
+  height: 13rem;
+}
+.about-me-post h2 {
+   margin-top: 1rem;
+  font-size: 1rem;
+  color: #2a4696;   
+}
+.about-me-post h3 {
+   margin-top: 0;
+  font-size: 0.75rem;
+  color: #6ca7f5;   
+}
+
+.about-me-post p {
+    margin-bottom: 16px;
+  color: #555555;  
+  font-size: 0.7rem;
+}
+
+.sidebar-wrapper {
+  background-color: hsl(0, 0%, 97%);
+  padding: 0.8rem;  
+    width: 15vw; 
+}
+
+.sidebar {
+  background-color: #ffffff;
+  padding: 20px;
+  box-sizing: border-box;
+
+}
+
+
+.sidebar h3 {
+  margin-top: 0;
+  font-size: 1.2rem;
+  color: #222;
+
+  padding-bottom: 8px;
+}
+
+
+
+.recent-post {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 15px;
+    border-bottom: 2px solid #eee;
+}
+
+.recent-post img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+
+}
+
+.recent-post a {
+  text-decoration: none;
+  color: #007BFF;
+  font-weight: bold;
+}
+
+.recent-post a:hover {
+  text-decoration: underline;
+}
+
